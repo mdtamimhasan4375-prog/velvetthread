@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us — Velvet Thread</title>
+<meta name="description" content="Contact the Velvet Thread studio about orders, shipping, returns, sizing or products.">
+<link rel="stylesheet" href="style.css">
+<script>try{if(localStorage.getItem("vt_theme")==="dark")document.documentElement.dataset.theme="dark"}catch(e){}</script>
+</head>
+<body>
+<div class="announce">We reply within <b>one business day</b></div>
+
+<header class="site">
+  <div class="wrap header-in">
+    <button type="button" class="icon-btn burger" id="burger" aria-label="Open menu">☰</button>
+    <a class="logo" href="index.html" aria-label="Velvet Thread home">
+      <svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#7a1f3d"/><path d="M17 17 L32 49 L47 17" stroke="#eec27f" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 17 Q32 26 40 17" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round"/></svg>
+      <span>Velvet Thread<small>Wear it on repeat</small></span>
+    </a>
+    <nav class="main" id="mainNav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop All</a>
+      <a href="shop.html?cat=Dresses">Dresses</a>
+      <a href="about.html">About</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html" class="active">Contact</a>
+      <a href="checkout.html">Checkout</a>
+    </nav>
+    <div class="header-actions">
+      <button type="button" class="icon-btn theme-toggle" aria-label="Switch to dark theme" aria-pressed="false" title="Dark / light theme">🌙</button>
+      <a class="account-link" href="login.html">Sign In</a>
+      <a class="icon-btn" href="shop.html" aria-label="Search the shop">⌕</a>
+      <button type="button" class="icon-btn open-cart" aria-label="Open cart">🛍<span class="cart-count" style="display:none">0</span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="wrap">
+      <div class="crumbs"><a href="index.html">Home</a> / Contact</div>
+      <h1>Talk to a human</h1>
+      <p>Sizing question, order help, or just want to tell us how the dress fit? Send a message — in a live store we reply within one business day.</p>
+    </div>
+  </section>
+
+  <div class="wrap contact-layout">
+    <div>
+      <div class="contact-card"><div class="perk-icon">✉</div><h3>Email us</h3><p>hello@velvetthread.demo<br>For orders, include your order number (like VT-482913) so we can help faster.</p></div>
+      <div class="contact-card"><div class="perk-icon">🕘</div><h3>Studio hours</h3><p>Saturday–Thursday, 9am–6pm (GMT+6).<br>Messages outside hours are answered the next business day.</p></div>
+      <div class="contact-card"><div class="perk-icon">📍</div><h3>The studio</h3><p>Velvet Thread Studio<br>House 12, Road 5, Dhanmondi<br>Dhaka 1209, Bangladesh</p></div>
+      <div class="contact-card"><div class="perk-icon">❓</div><h3>Quick answers</h3><p>Shipping, returns, sizing and promo codes are covered in our <a class="link-btn" href="faq.html">FAQ</a> — most questions are answered there in seconds.</p></div>
+    </div>
+
+    <div class="card-box" style="margin:0">
+      <h2>Send a message</h2>
+      <div class="alert" id="contactAlert" role="alert"></div>
+      <form id="contactForm" novalidate>
+        <div class="form-grid">
+          <div class="field"><label for="ctName">Your name</label><input id="ctName" autocomplete="name" placeholder="Ayesha Karim"><span class="error-text">Please enter your name.</span></div>
+          <div class="field"><label for="ctEmail">Email address</label><input id="ctEmail" type="email" autocomplete="email" placeholder="you@example.com"><span class="error-text">Please enter a valid email address.</span></div>
+          <div class="field"><label for="ctTopic">Topic</label>
+            <select id="ctTopic">
+              <option value="">Select a topic…</option>
+              <option>Order help</option><option>Shipping &amp; delivery</option><option>Returns &amp; exchanges</option>
+              <option>Sizing &amp; fit</option><option>Product question</option><option>Something else</option>
+            </select><span class="error-text">Please choose a topic.</span></div>
+          <div class="field"><label for="ctOrder">Order number <span style="color:var(--muted);font-weight:400">(optional)</span></label><input id="ctOrder" placeholder="VT-000000" autocomplete="off"></div>
+          <div class="field full"><label for="ctMessage">Message</label>
+            <textarea id="ctMessage" rows="6" placeholder="Tell us how we can help… (at least 10 characters)"></textarea>
+            <span class="error-text">Please write a message of at least 10 characters.</span></div>
+        </div>
+        <button type="submit" class="btn block">Send Message</button>
+        <p class="hint" style="color:var(--muted);font-size:.88rem;margin-top:.8rem;text-align:center">Demo form: validated in your browser only — nothing is sent or stored.</p>
+      </form>
+    </div>
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="index.html" style="color:#fff">
+          <svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#c45a7c"/><path d="M17 17 L32 49 L47 17" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Velvet Thread<small style="color:#c9a7b6">Wear it on repeat</small></span>
+        </a>
+        <p>An original fashion label making small, considered collections in better fabric at honest prices.</p>
+      </div>
+      <div><h4>Shop</h4><ul>
+        <li><a href="shop.html">All Products</a></li>
+        <li><a href="shop.html?cat=Dresses">Dresses</a></li>
+        <li><a href="shop.html?cat=Tops">Tops &amp; Knits</a></li>
+        <li><a href="shop.html?cat=Bottoms">Bottoms</a></li>
+        <li><a href="shop.html?cat=Shoes">Shoes</a></li>
+        <li><a href="shop.html?cat=Accessories">Accessories</a></li>
+      </ul></div>
+      <div><h4>Account</h4><ul>
+        <li><a href="account.html">My Account</a></li>
+        <li><a href="login.html">Sign In</a></li>
+        <li><a href="signup.html">Create Account</a></li>
+        <li><a href="account.html#wishlist">Wishlist</a></li>
+        <li><a href="account.html#orders">Order History</a></li>
+        <li><a href="checkout.html">Checkout</a></li>
+      </ul></div>
+      <div><h4>Help</h4><ul>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="faq.html#shipping">Shipping &amp; Returns</a></li>
+        <li><a href="faq.html#sizing">Size Guide</a></li>
+      </ul></div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Velvet Thread. Demo storefront — no real orders are processed.</span>
+      <span class="pay-tags"><span>VISA</span><span>MASTERCARD</span><span>AMEX</span><span>PAYPAL</span><span>APPLE PAY</span></span>
+    </div>
+  </div>
+</footer>
+
+<div class="overlay" id="overlay"></div>
+
+<aside class="drawer" id="cartDrawer" aria-label="Shopping cart">
+  <div class="drawer-head"><h3>Your Cart</h3><button type="button" class="close-btn" id="closeDrawer" aria-label="Close cart">✕</button></div>
+  <div class="ship-progress"><span id="shipMsg"></span><div class="ship-bar"><i id="shipFill" style="width:0%"></i></div></div>
+  <div class="drawer-items" id="cartItems"></div>
+  <div class="drawer-foot" id="cartFoot">
+    <div class="totals">
+      <div><span>Subtotal</span><b id="ctSub">$0.00</b></div>
+      <div class="hidden" id="ctDiscountRow"><span>Discount</span><b id="ctDiscount" style="color:var(--ok)">−$0.00</b></div>
+      <div><span>Shipping</span><b id="ctShip">$0.00</b></div>
+      <div class="grand"><span>Total</span><span id="ctTotal">$0.00</span></div>
+    </div>
+    <a class="btn block" href="checkout.html">Proceed to Checkout</a>
+    <button type="button" class="link-btn" id="continueShopping" style="display:block;margin:1rem auto 0">Continue shopping</button>
+  </div>
+</aside>
+
+<div class="modal" id="productModal" role="dialog" aria-modal="true" aria-label="Product details">
+  <div class="modal-card">
+    <button type="button" class="close-btn modal-close" id="closeModal" aria-label="Close product details">✕</button>
+    <div class="modal-grid">
+      <div class="modal-visual" id="modalVisual"></div>
+      <div class="modal-body">
+        <span class="eyebrow" id="modalCat"></span>
+        <h2 id="modalName"></h2>
+        <div class="rating" id="modalRating"></div>
+        <div class="price-row" id="modalPrice" style="margin-top:.6rem"></div>
+        <p class="desc" id="modalDesc"></p>
+        <label class="title" style="font-weight:800;font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)">Select size</label>
+        <div class="size-row" id="modalSizes"></div>
+        <div class="modal-buy">
+          <div class="qty-row">
+            <button type="button" class="qty-btn" id="modalQtyMinus" aria-label="Decrease quantity">−</button>
+            <span class="qty-num" id="modalQty">1</span>
+            <button type="button" class="qty-btn" id="modalQtyPlus" aria-label="Increase quantity">+</button>
+          </div>
+          <button type="button" class="btn" id="modalAdd">Add to Cart</button>
+        </div>
+        <button type="button" class="link-btn" id="modalWish" style="margin-top:1rem">♡ Add to Wishlist</button>
+        <ul class="meta-list">
+          <li><b>Fabric:</b> <span id="modalFabric"></span></li>
+          <li><b>SKU:</b> <span id="modalSku"></span></li>
+          <li><b>Shipping:</b> Free over $75 · arrives in 3–5 business days</li>
+          <li><b>Returns:</b> Free within 30 days</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
